@@ -263,11 +263,13 @@ function App() {
     page: PagePreview,
     event: ReactPointerEvent<HTMLDivElement>,
   ) => {
-    if (!placingMode) {
+    if ((event.target as HTMLElement).closest('.text-item')) {
       return
     }
 
-    if ((event.target as HTMLElement).closest('.text-item')) {
+    setSelectedId(null)
+
+    if (!placingMode) {
       return
     }
 

@@ -267,7 +267,7 @@
   padding: 1px 3px;
   border-radius: 6px;
   border: 1px dashed transparent;
-  background: rgba(254, 249, 195, 0.3);
+  background: transparent;
   cursor: grab;
   user-select: none;
   touch-action: none;
@@ -278,7 +278,7 @@
 .text-item.active {
   border-color: rgba(249, 115, 22, 0.85);
   box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.22);
-  background: rgba(255, 255, 255, 0.94);
+  background: transparent;
 }
 
 .text-item:active {
